@@ -70,7 +70,7 @@ export default function HomePage() {
               <Stat label="Cheapest unit" value={inr(stats.cheapest)} />
             </dl>
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
-              Sample edition, backed by EF. A unit is a directory holding, not a sale deed.
+              Backed by EF. A unit is a directory holding, not a sale deed.
             </p>
           </div>
           <div className="relative border border-foreground/15 bg-card p-3 sm:p-4">
@@ -134,7 +134,7 @@ export default function HomePage() {
             By state
           </p>
           <h2 className="mt-2 max-w-xl font-heading text-4xl tracking-tight md:text-5xl">
-            {count(stats.states)} states in this edition
+            {count(stats.states)} states on the directory
           </h2>
           <ul className="mt-8 grid grid-cols-2 gap-px bg-border sm:grid-cols-3 lg:grid-cols-6">
             {states.map((state) => (

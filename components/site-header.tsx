@@ -36,7 +36,7 @@ export function SiteHeader() {
     <div className="sticky top-0 z-40">
       <div className="bg-primary text-primary-foreground">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-1.5 text-[0.68rem] tracking-[0.16em] uppercase">
-          <p>Sample edition · December 2026</p>
+          <p>December 2026</p>
           <p>Backed by EF</p>
         </div>
       </div>

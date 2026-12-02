@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { landUseMeta, landUses } from "@/lib/land-use";
-import { BOARD, northeast, mainland, project, ringPath } from "@/lib/geo";
+import { BOARD, indiaRings, project, ringPath } from "@/lib/geo";
 import { inr } from "@/lib/format";
 import { parcels, unitPrice } from "@/lib/parcels";
 import { cn } from "@/lib/utils";
@@ -22,24 +22,22 @@ export function IndiaBoard({
 
   return (
     <div className={compact ? "mx-auto max-w-sm" : undefined}>
-      <div className="relative" role="group" aria-label="Parcels on a simplified map of India">
+      <div className="relative" role="group" aria-label="Parcels on a map of India">
         <svg
           viewBox={`${-PAD} ${-PAD} ${width} ${height}`}
           className="h-auto w-full"
           aria-hidden="true"
         >
-          <path
-            d={ringPath(mainland)}
-            className="fill-[color-mix(in_oklch,var(--card),var(--pine)_8%)] stroke-foreground/75"
-            strokeWidth={0.28}
-            strokeLinejoin="round"
-          />
-          <path
-            d={ringPath(northeast)}
-            className="fill-[color-mix(in_oklch,var(--card),var(--pine)_8%)] stroke-foreground/75"
-            strokeWidth={0.28}
-            strokeLinejoin="round"
-          />
+          {indiaRings.map((ring, index) => (
+            <path
+              key={index}
+              d={ringPath(ring)}
+              className="fill-[color-mix(in_oklch,var(--card),var(--pine)_8%)] stroke-foreground/75"
+              strokeWidth={0.18}
+              strokeLinejoin="round"
+              strokeLinecap="round"
+            />
+          ))}
         </svg>
         {parcels.map((parcel) => {
           const point = project(parcel.lat, parcel.lon);
