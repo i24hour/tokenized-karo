@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     template: "%s · Tokenized Karo",
   },
   description:
-    "Browse parcels across India and buy equal digital units in them. Tokenized Karo is a sample land directory, backed by EF.",
+    "Browse parcels across India and buy equal digital units in them. Tokenized Karo is a land directory, backed by EF.",
 };
 
 export const viewport: Viewport = {

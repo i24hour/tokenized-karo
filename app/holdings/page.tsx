@@ -5,7 +5,7 @@ import { HoldingsBook } from "@/components/holdings-book";
 export const metadata: Metadata = {
   title: "Holdings",
   description:
-    "Holding slips for digital land units you have bought in this sample edition of Tokenized Karo.",
+    "Holding slips for digital land units you have bought on Tokenized Karo.",
 };
 
 export default function HoldingsPage() {
@@ -18,7 +18,7 @@ export default function HoldingsPage() {
         Holdings on this device.
       </h1>
       <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
-        A purchase in this edition is stored here, in the browser, under the name you wrote. Release
+        A purchase is stored here, in the browser, under the name you wrote. Release
         a slip and those units are open again.
       </p>
       <div className="mt-8">

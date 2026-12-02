@@ -10,11 +10,11 @@ export default function ParcelNotFound() {
         No such record
       </p>
       <h1 className="mt-3 max-w-xl font-heading text-5xl leading-[0.95] tracking-tight">
-        That directory name is not in this edition.
+        That name is not in the directory.
       </h1>
       <p className="mt-4 max-w-lg text-sm leading-relaxed text-muted-foreground">
-        The address does not match a parcel. The sample directory is finite, and this one is not on
-        it.
+        The address does not match a parcel. Check the spelling, or browse the directory for the
+        record.
       </p>
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
         <Link href="/directory" className={cn(buttonVariants(), "h-11 px-5")}>

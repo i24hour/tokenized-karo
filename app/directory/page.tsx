@@ -8,7 +8,7 @@ import { directoryStats } from "@/lib/parcels";
 export const metadata: Metadata = {
   title: "Directory",
   description:
-    "Search the Tokenized Karo sample directory: parcels across India, with area, use, and the price of one unit.",
+    "Search the Tokenized Karo directory: parcels across India, with area, use, and the price of one unit.",
 };
 
 export default function DirectoryPage() {
@@ -20,7 +20,7 @@ export default function DirectoryPage() {
         The directory
       </p>
       <h1 className="mt-2 max-w-3xl font-heading text-[clamp(2.6rem,6vw,4.8rem)] leading-[0.95] tracking-tight text-balance">
-        Every parcel in this edition.
+        Every parcel on the directory.
       </h1>
       <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
         {count(stats.parcels)} records across {count(stats.states)} states. Filter by state or use,
