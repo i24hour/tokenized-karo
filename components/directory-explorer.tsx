@@ -171,8 +171,7 @@ export function DirectoryExplorer() {
             <div className="border border-dashed border-foreground/25 px-6 py-16 text-center">
               <h2 className="font-heading text-4xl tracking-tight">Nothing matches.</h2>
               <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
-                No parcel in this edition fits that search. Clear it and the full directory comes
-                back.
+                No parcel fits that search. Clear it and the full directory comes back.
               </p>
               <Button type="button" className="mt-6 h-11" onClick={clearFilters}>
                 Clear the search
@@ -317,7 +316,7 @@ function FilterLists({
 
 function resultPhrase(length: number, filtered: boolean): string {
   if (!filtered) {
-    return length === 1 ? "parcel in this edition" : "parcels in this edition";
+    return length === 1 ? "parcel" : "parcels";
   }
   return length === 1 ? "parcel matches" : "parcels match";
 }

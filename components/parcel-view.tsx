@@ -71,7 +71,7 @@ export function ParcelView({ parcel }: { parcel: Parcel }) {
             <Fact label="Each unit" value={sqmLabel(SQM_PER_UNIT)} />
             <Fact label="A unit costs" value={inr(price)} />
             <Fact label="Directory value" value={inrCompact(parcelValue(parcel))} />
-            <Fact label="Open in this edition" value={count(parcel.available)} />
+            <Fact label="Open units" value={count(parcel.available)} />
             <Fact label="Opened" value={longDate(parcel.openedOn)} />
           </dl>
 

@@ -105,8 +105,7 @@ export function BuyPanel({ parcel }: { parcel: Parcel }) {
           </div>
         </dl>
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-          Nothing was charged. This sample edition keeps the slip on this device. It is not a sale
-          deed.
+          Nothing was charged. The slip stays on this device. It is not a sale deed.
         </p>
         <div className="mt-5 flex flex-col gap-2">
           <Button
@@ -253,8 +252,8 @@ export function BuyPanel({ parcel }: { parcel: Parcel }) {
           {units > 0 ? `Buy ${count(units)} · ${inr(total)}` : "Buy units"}
         </Button>
         <p className="text-xs leading-relaxed text-muted-foreground">
-          This sample edition records the purchase on this device and does not take payment. A unit
-          is not a sale deed, and it does not change the revenue record.
+          The purchase is recorded on this device, and no payment is taken. A unit is not a sale
+          deed, and it does not change the revenue record.
         </p>
       </form>
     </section>
