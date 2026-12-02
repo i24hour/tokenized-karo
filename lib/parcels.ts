@@ -16,7 +16,7 @@ export type Parcel = {
   acres: number;
   /** Directory value of one acre, in rupees. */
   acrePriceInr: number;
-  /** Units still open in the sample edition, before a purchase on this device. */
+  /** Units still open before a purchase on this device. */
   available: number;
   lat: number;
   lon: number;
@@ -121,7 +121,7 @@ export const parcels: readonly Parcel[] = [
     record:
       "The parcel is a residential rectangle between two compounds, with a short approach from the Sarjapur–Attibele road. The directory price follows what land along this belt is asked for, divided into 750 units.",
     soil: "Red loam, thin on the ridge and deeper toward the rear boundary.",
-    water: "Municipal supply does not reach the gate. A bore is marked, yield untested in this edition.",
+    water: "Municipal supply does not reach the gate. A bore is marked, and its yield is untested.",
     access: "A thirty-foot approach road, then the parcel on the left.",
     featured: false,
     openedOn: "2026-01-22",
@@ -311,7 +311,7 @@ export const parcels: readonly Parcel[] = [
     summary:
       "Six-tenths of an acre of coconut behind Cavelossim, a small parcel with very little left open.",
     record:
-      "The trees are in two lines with a clear middle. The parcel is hinterland, not a beach plot, which the directory states because the price is still a coastal price. Open units are few because most of this edition is already spoken for.",
+      "The trees are in two lines with a clear middle. The parcel is hinterland, not a beach plot, which the directory states because the price is still a coastal price. Open units are few because most of them are already spoken for.",
     soil: "Sandy loam, quick to drain.",
     water: "An open well at the rear, sweet through the last listed summer.",
     access: "A village lane off the Cavelossim road, then a gate in the compound wall.",

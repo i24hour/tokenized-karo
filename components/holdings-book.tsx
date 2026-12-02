@@ -31,7 +31,7 @@ export function HoldingsBook() {
         <h2 className="font-heading text-3xl tracking-tight">The slips could not be read.</h2>
         <p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground">
           Something is stored on this device under the holdings key, and it is not a holding slip
-          this edition understands. New purchases are held back so that record is not overwritten.
+          the directory can read. New purchases are held back so that record is not overwritten.
         </p>
       </div>
     );

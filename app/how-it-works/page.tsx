@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "How a unit works",
   description:
-    "How Tokenized Karo divides a parcel into equal digital units, what a holding slip is, and what this sample edition does not do.",
+    "How Tokenized Karo divides a parcel into equal digital units, what a holding slip is, and what a unit is not.",
 };
 
 const exampleUnits = 10;
@@ -61,12 +61,12 @@ export default function HowItWorksPage() {
         <Rule
           index="03"
           title="You buy units, and a slip is written"
-          body="You choose how many units, and the name they should be held in. This edition writes a holding slip on your device. You can open it later, buy more, or release it. Releasing puts the units back among the open count."
+          body="You choose how many units, and the name they should be held in. Buying writes a holding slip on your device. You can open it later, buy more, or release it. Releasing puts the units back among the open count."
         />
         <Rule
           index="04"
           title="The directory stays public"
-          body="Anyone can read a record. Holdings are yours, on the device that made the purchase. The sample edition does not publish your name."
+          body="Anyone can read a record. Holdings are yours, on the device that made the purchase. Your name stays there. The directory does not publish it."
         />
       </ol>
 
@@ -178,7 +178,7 @@ export default function HowItWorksPage() {
       </section>
 
       <section className="mt-14 max-w-2xl">
-        <h2 className="font-heading text-3xl tracking-tight">What this edition does not do</h2>
+        <h2 className="font-heading text-3xl tracking-tight">What a unit is not</h2>
         <ul className="mt-4 space-y-3 text-sm leading-relaxed">
           <li>It does not take payment. The amount on a slip is a recorded directory price.</li>
           <li>
